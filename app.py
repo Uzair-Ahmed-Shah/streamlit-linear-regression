@@ -3,6 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 import plotly.graph_objects as go
 from sklearn.metrics import mean_squared_error
+import time
 
 st.set_page_config(page_title="Linear Regression Visualizer", layout="wide")
 
@@ -168,6 +169,7 @@ with tab4:
                 ax.set_title(f"Gradient Descent Step {i+1}")
                 plot_spot.pyplot(fig)
                 plt.close(fig)
+                time.sleep(0.05)
                 
         st.success(f"Converged to m={m:.2f}, b={b:.2f} with MSE={loss:.2f}")
 
